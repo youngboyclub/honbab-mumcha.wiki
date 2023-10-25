@@ -5,7 +5,7 @@
     💬 데일리 스크럼
   </summary>
   <ul>
-   <li>날짜</li>
+   <li><a href="">10.25</a></li>
    <li>날짜</li>
    <li>날짜</li>
   </ul>
