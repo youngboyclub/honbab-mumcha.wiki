@@ -14,16 +14,16 @@
 
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
-||||1|2|[3](https://github.com/likelion-lab10/godlife/wiki/2023%EB%85%84-03%EC%9B%94-03%EC%9D%BC)|[4](https://github.com/likelion-lab10/godlife/wiki/2023%EB%85%84-03%EC%9B%94-04%EC%9D%BC)|
-|5|[6](https://github.com/likelion-lab10/godlife/wiki/2023%EB%85%84-03%EC%9B%94-06%EC%9D%BC)|7|8|9|[10](https://github.com/likelion-lab10/godlife/wiki/23.03.10-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|11|
-|12|13|[14](https://github.com/likelion-lab10/godlife/wiki/23.03.14-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[15](https://github.com/likelion-lab10/godlife/wiki/23.03.15-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[16](https://github.com/likelion-lab10/godlife/wiki/23.03.16-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[17](https://github.com/likelion-lab10/godlife/wiki/23.03.17-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|18|
-|19|20|[21](https://github.com/likelion-lab10/godlife/wiki/23.03.21-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|[22]()|[23](https://github.com/likelion-lab10/godlife/wiki/23.03.23-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)|24|25|
-|26|27|28|29|30|31|
+||||1|2|3|4|
+|5|6|7|8|9|10|11|
+|12|13|14|15|16|17|18|
+|19|20|21|22|23|24|25|
+|26|27|28|29|30|
 
 ## 📝 주간 스프린트 회의
-|Sprint1|Sprint2|Sprint3|
-|---|---|---|
-|[3월 10일](https://github.com/likelion-lab10/godlife/wiki/23.03.06-~-23.03.10-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 17일](https://github.com/likelion-lab10/godlife/wiki/23.03.13-~-23.03.17-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)|[3월 24일]()
+|Sprint1|Sprint2|Sprint3|Sprint4
+|---|---|---|---|
+|11월 3일|11월 10일|11월 17일|11월 24일
 
 
 
