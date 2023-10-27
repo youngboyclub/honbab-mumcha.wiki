@@ -6,7 +6,7 @@
   </summary>
   <ul>
    <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/23.10.25-%ED%9A%8C%EC%9D%98%EB%A1%9D">10.25</a></li>
-   <li>날짜</li>
+   <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/10.26">10/26</a></li>
    <li>날짜</li>
   </ul>
  </details>
