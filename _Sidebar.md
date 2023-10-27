@@ -32,7 +32,7 @@
 
 <h1> 📚 Ground Rule</h1>
 <ul>
- <li>커밋 컨벤션</li>
- <li>코딩 컨벤션</li>
- <li>브랜치 컨벤션</li>
+ <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98">커밋 컨벤션</a></li>
+ <li><a href="">코딩 컨벤션</a></li>
+ <li><a href="">브랜치 컨벤션</a></li>
 </ul>
