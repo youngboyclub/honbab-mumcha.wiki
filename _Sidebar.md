@@ -9,7 +9,8 @@
    <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/23.11.03">11.03 데일리 스크럼</a></li>
    <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/23.11.06-%ED%9A%8C%EC%9D%98%EB%A1%9D">11.06 데일리 스크럼</a></li>
    <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/23.11.10-%ED%9A%8C%EC%9D%98%EB%A1%9D">11.10 데일리 스크럼</a></li>
-   <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/23.11.10-%ED%9A%8C%EC%9D%98%EB%A1%9D">11.10 데일리 스크럼</a></li>
+   <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/23.11.13-%ED%9A%8C%EC%9D%98%EB%A1%9D">11.13 데일리 스크럼</a></li>
+   <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/23.11.13-%ED%9A%8C%EC%9D%98%EB%A1%9D">11.13 데일리 스크럼</a></li>
   </ul>
  </details>
 
