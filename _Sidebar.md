@@ -11,23 +11,7 @@
   </ul>
  </details>
 
- <details>
-  <summary>
-    🥸 주간 스프린트 회의
-  </summary>
-  <ul>
-   <li><a href="/">날짜</a></li>
-  </ul>
- </details>
-
- <details>
-  <summary>
-    🫠 주간 스프린트 회고
-  </summary>
-  <ul>
-   <li><a href="/">날짜</a></li>
-  </ul>
- </details>
+ 
 
 
 <h1> 📚 Ground Rule</h1>
