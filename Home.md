@@ -15,8 +15,8 @@
 |일|월|화|수|목|금|토|
 |---|---|---|---|---|---|---|
 ||||1|2|[3](https://github.com/youngboyclub/honbab-mumcha/wiki/23.11.03)|4|
-|5|6|7|8|9|10|11|
-|12|13|14|15|16|17|18|
+|5|[6](https://github.com/youngboyclub/honbab-mumcha/wiki/23.11.06-%ED%9A%8C%EC%9D%98%EB%A1%9D)|7|8|9|[10](https://github.com/youngboyclub/honbab-mumcha/wiki/23.11.10-%ED%9A%8C%EC%9D%98%EB%A1%9D)|11|
+|12|[13](https://github.com/youngboyclub/honbab-mumcha/wiki/23.11.13-%ED%9A%8C%EC%9D%98%EB%A1%9D)|[14](https://github.com/youngboyclub/honbab-mumcha/wiki/23.11.14-%ED%9A%8C%EC%9D%98%EB%A1%9D)|15|[16](https://github.com/youngboyclub/honbab-mumcha/wiki/23.11.16-%ED%9A%8C%EC%9D%98%EB%A1%9D)|17|18|
 |19|20|21|22|23|24|25|
 |26|27|28|29|30|
 
