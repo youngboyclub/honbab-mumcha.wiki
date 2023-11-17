@@ -20,7 +20,7 @@
     📑 명세서 모음
   </summary>
   <ul>
-   <li><a href="">팀 정보</a></li>
+   <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/%ED%8C%80">팀 정보</a></li>
    <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/DB-%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C">DB 테이블 명세</a></li>
    <li><a href="">요구사항 정의서</a></li>
    <li><a href="">API 명세서</a></li>
