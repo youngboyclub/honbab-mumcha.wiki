@@ -1,3 +1,8 @@
+# 테이블 명세서
+
+[DB테이블 명세.pdf](https://github.com/youngboyclub/honbab-mumcha/files/13387453/DB.pdf)
+
+
 <h2>USER</h2>
 
 key | 컬럼설명 | 컬럼명(영어) | 타입 | NULL | 비고
@@ -85,4 +90,3 @@ FK | 사용자번호 | USER_ID | BIGINT | NOT NULL |  
   | 등록일 | REG_DATE | DATETIME | NOT NULL |  
 
 
-<!-- notionvc: 183e3cdc-1e6c-4dd3-a14a-d9a429cd7c97 -->
