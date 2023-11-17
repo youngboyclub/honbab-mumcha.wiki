@@ -15,6 +15,17 @@
    <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/23.11.17-%ED%9A%8C%EC%9D%98%EB%A1%9D">11.17 데일리 스크럼</a></li>
   </ul>
  </details>
+ <details>
+  <summary>
+    📑 명세서 모음
+  </summary>
+  <ul>
+   <li><a href="">팀 정보</a></li>
+   <li><a href="">DB 테이블 명세</a></li>
+   <li><a href="">요구사항 정의서</a></li>
+   <li><a href="">API 명세서</a></li>
+  </ul>
+ </details>
 
  
 
