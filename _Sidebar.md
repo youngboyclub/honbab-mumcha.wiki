@@ -22,7 +22,7 @@
   <ul>
    <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/%ED%8C%80">팀 정보</a></li>
    <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/DB-%ED%85%8C%EC%9D%B4%EB%B8%94-%EB%AA%85%EC%84%B8%EC%84%9C">DB 테이블 명세</a></li>
-   <li><a href="">요구사항 정의서</a></li>
+   <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EC%9D%98%EC%84%9C">요구사항 정의서</a></li>
    <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C">API 명세서</a></li>
    <li><a href="https://github.com/youngboyclub/honbab-mumcha/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD">개발 환경</a></li>
   </ul>
