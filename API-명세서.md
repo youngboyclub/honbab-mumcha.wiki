@@ -2,7 +2,7 @@
 [apinote.pdf](https://github.com/youngboyclub/honbab-mumcha/files/13387897/apinote.pdf)
 
 ## 상세
-<h2>Board - Controller</h2>
+<h2>Board-Controller</h2>
 
 기능 설명 | URL | HTTP Method
 -- | -- | --
