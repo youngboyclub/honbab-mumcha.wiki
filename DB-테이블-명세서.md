@@ -19,7 +19,7 @@ PK | 사용자번호 | USER_ID | BIGINT | NOT NULL |  
   | MBTI | MBTI | VARCHAR(32) | NULL |  
 
 
-<h2>Likes</h2>
+<h2>LIKES</h2>
 
 key | 컬럼설명 | 컬럼명(영어) | 타입 | NULL | 비고
 -- | -- | -- | -- | -- | --
@@ -66,7 +66,7 @@ reject : -1 |   |   |   |   |  
   | 주소Y좌표 | LOCATION_Y | VARCHAR(255) | NOT NULL |  
 
 
-<h2>Review</h2>
+<h2>REVIEW</h2>
 
 key | 컬럼설명 | 컬럼명(영어) | 타입 | NULL | 비고
 -- | -- | -- | -- | -- | --
