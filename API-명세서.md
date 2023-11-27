@@ -1,5 +1,5 @@
 # API 명세서
-[apinote.pdf](https://github.com/youngboyclub/honbab-mumcha/files/13470632/apinote.pdf)
+[API_명세서.pdf](https://github.com/youngboyclub/honbab-mumcha/files/13470668/API_.pdf)
 
 
 ## 상세
