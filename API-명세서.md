@@ -1,5 +1,6 @@
 # API 명세서
-[apinote.pdf](https://github.com/youngboyclub/honbab-mumcha/files/13387897/apinote.pdf)
+[apinote.pdf](https://github.com/youngboyclub/honbab-mumcha/files/13470632/apinote.pdf)
+
 
 ## 상세
 <h2>Board-Controller</h2>
