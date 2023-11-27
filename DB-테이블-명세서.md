@@ -66,7 +66,7 @@ reject : -1 |   |   |   |   |  
   | 주소Y좌표 | LOCATION_Y | VARCHAR(255) | NOT NULL |  
 
 
-<h2>REVIEW</h2>
+<h2>REVIEW(기능 추가 예정)</h2>
 
 key | 컬럼설명 | 컬럼명(영어) | 타입 | NULL | 비고
 -- | -- | -- | -- | -- | --
@@ -79,7 +79,7 @@ FK | 파일 번호 | FILE_NO | BIGINT | NOT NULL |  
   | 조회수 | HIT | INT | NULL |  
 
 
-<h2>REPLY</h2>
+<h2>REPLY(기능 추가 예정)</h2>
 
 key | 컬럼설명 | 컬럼명(영어) | 타입 | NULL | 비고
 -- | -- | -- | -- | -- | --
