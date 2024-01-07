@@ -1,5 +1,5 @@
 # API 명세서
-[API_명세서.pdf](/Users/rsh/Desktop)
+[API_명세서.pdf]()
 
 ## Board-Controller
 
