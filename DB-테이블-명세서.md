@@ -1,8 +1,5 @@
 # 테이블 명세서
 
-[DB테이블 명세.pdf](https://github.com/youngboyclub/honbab-mumcha/files/13387453/DB.pdf)
-
-
 <h2>USERS</h2>
 
 key | 컬럼설명 | 컬럼명(영어) | 타입 | NULL | 비고
