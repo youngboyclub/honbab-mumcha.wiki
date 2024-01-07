@@ -1,5 +1,5 @@
 # API 명세서
-[API_명세서.pdf]()
+[API_명세서.pdf](https://drive.google.com/file/d/1v3trg-SRA32-5IS3huxvZSiZlMex5T4q/view?usp=drive_link)
 
 ## Board-Controller
 
