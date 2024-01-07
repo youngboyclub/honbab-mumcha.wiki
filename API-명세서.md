@@ -9,9 +9,9 @@
 -- | -- | --
 모든 모집글 조회 | /api/board | GET
 모집글 작성 | /api/board/new | POST
-모집글 삭제 | /api/board/delete/{id} | DELETE
-모집글 수정 | /api/board/edit/{id} | PUT
-모집글 상세 페이지 입장 | /api/board/boardDetails/{id} | GET
+모집글 삭제 | /api/board/boardDetails/delete/{id} | DELETE
+모집글 수정 | /api/board/boardDetails/edit/{id} | PUT
+모집글 상세 페이지 조회 | /api/board/boardDetails/{id} | GET
 음식 카테고리 검색 | /api/board/food/{foodCategory} | GET
 장소 카테고리 검색 | /api/board/place/{placeCategory} | GET
 키워드 검색 | /api/board/findby/{keyword} | GET
@@ -27,7 +27,7 @@
 파티참가 거절하기 | /api/app/denyparticipants | POST
 좋아요 버튼 활성화 | /api/app/likes | POST
 좋아요 버튼 비활성화 | /api/app/dislikes | POST
-좋아요 한 모집글 리스트 불러오기 | /api/app/find/likes | POST
+좋아요 클릭한 모집글 리스트 불러오기 | /api/app/find/likes | POST
 특정 모집글의 좋아요 유무 조회 | /api/app/find/like/{id} | GET
 
 
@@ -38,7 +38,7 @@
 내가 참여중인 모든글 조회 | /api/my | GET
 카테고리 별 게시물 조회<br>(내가 쓴 글, 참여 중인 파티, 내 좋아요 목록) | /api/my/board/{myCategory} | GET
 내 모집글에 신청한 유저 리스트 | /api/my/party | POST
-
+특정 모집글에 대한 참가자리스트 조회 | /api/my/party/{id} | GET
 
 <h2>User-Controller</h2>
 
